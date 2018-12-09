@@ -16,7 +16,7 @@ NullPointerException кидает при попытке обратиться п�
 
 поле "int" в базе данных, которое также может быть NULL. Int в Java не может быть null; может использоваться целая ссылка. Автобоксинг и распаковка предоставляют возможность избежать постороннего кода в преобразованиях назад и вперед.
 
-2) Когда необходимо использовать finalize
+# 2) Когда необходимо использовать finalize
 
 Я вижу, что с Java 9, Object.finalize() устарел! Они указывают нам на java.lang.ref.Cleaner и java.lang.ref.PhantomReference как альтернативы.
 
@@ -38,8 +38,12 @@ finalize может быть полезен для улавливания уте
 
 Под "отказаться от finalize" подразумевалось не использовать его в том числе в объекте, который непосредственно держит ресурс (например, FileInputStream). Хотя это было писано четыре года назад. Сейчас PhantomReference даже в данном случае выглядит привлекательнее. Тем более, в Java 9 появится публичный Cleaner, который гораздо лучше finalize.
 
+# 3) Написать неизменяемый класс Кошка, у которой есть список котят, имя, возраст, цвет. Написать правильный equals и hashCode.
 
+смотри код на [странице](https://github.com/alphaHackerMax/TaskList-1/tree/master/src/com/company)
 
-3) Написать неизменяемый класс Кошка, у которой есть список котят, имя, возраст, цвет. Написать правильный equals и hashCode.
+код класса [здесь](https://github.com/alphaHackerMax/TaskList-1/blob/master/src/com/company/MyCat.java)
+
+код класса Main для проверки работы [в этом файле](https://github.com/alphaHackerMax/TaskList-1/blob/master/src/com/company/Main.java)
 
 4) В классе Object есть метод: public native int hashCode() для в сигнатуре данного метода стоит модификатор native?
