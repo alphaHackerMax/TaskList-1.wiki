@@ -46,4 +46,5 @@ finalize может быть полезен для улавливания уте
 
 код класса Main для проверки работы [в этом файле](https://github.com/alphaHackerMax/TaskList-1/blob/master/src/com/company/Main.java)
 
-4) В классе Object есть метод: public native int hashCode() для в сигнатуре данного метода стоит модификатор native?
+# 4) В классе Object есть метод: public native int hashCode() для в сигнатуре данного метода стоит модификатор native?
+Модификатор native говорит о том, что метод реализован на другом языке - на языке на котором написана конкретная JVM. Для наиболее распространенных реализаций JVM - это С/С++.
